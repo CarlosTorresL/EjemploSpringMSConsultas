@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 @Data
-
+//Anotaciones Entity
 @Entity
 @Table(name = "consultas")
 public class Consulta {
