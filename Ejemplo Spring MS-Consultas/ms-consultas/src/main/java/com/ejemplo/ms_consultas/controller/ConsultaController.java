@@ -16,7 +16,7 @@ public class ConsultaController {
 
     @Autowired
     private ConsultaService consultaService;
-    //Listado de todas las consultas
+    //Listado de consultas
     @GetMapping
     public ResponseEntity<?> getConsultas() {
         return ResponseEntity.ok(consultaService.findAll()) ;
