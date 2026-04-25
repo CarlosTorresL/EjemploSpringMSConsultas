@@ -8,6 +8,7 @@ import org.springframework.cloud.netflix.eureka.server.EnableEurekaServer;
 //colocar anotación eureka server
 @EnableEurekaServer
 //Comentario prueba
+//comments
 
 public class EurekaServerApplication {
 
