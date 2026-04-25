@@ -21,7 +21,7 @@ public class ConsultaController {
     public ResponseEntity<?> getConsultas() {
         return ResponseEntity.ok(consultaService.findAll()) ;
     }
-
+    //Nueva consulta
     @PostMapping
     public ResponseEntity<?> createConsulta(@Valid @RequestBody Consulta consulta) {
         return ResponseEntity.status(HttpStatus.CREATED).body(consultaService.save(consulta));
