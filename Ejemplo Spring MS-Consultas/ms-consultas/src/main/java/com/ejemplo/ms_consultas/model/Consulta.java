@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 @Entity
 @Table(name = "consultas")
 public class Consulta {
-
+//Comentarios prueba
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
